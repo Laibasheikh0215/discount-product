@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product List Manager</title>
+
+    <style>
+        body {
+            font-family: Poppins, sans-serif;
+            background-image: url(img.jfif);
+            background-size: cover;
+            background-repeat: no-repeat;
+            margin: 0;
+            padding: 30px;
+            text-align: center;
+            color: #fff;
+            margin-right: 60px;
+        }
+
+        h1 {
+            margin-bottom: 10px;
+            color: white;
+        }
+
+        ul {
+            padding: 0;
+        }
+
+        .product-item {
+            background: #fff;
+            color: #333;
+            margin: 12px auto;
+            padding: 8px;
+            width: 300px;
+            border-radius: 10px;
+            font-size: 18px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+            transition: 0.3s;
+        }
+
+        .product-item:hover {
+            transform: scale(1.03);
+        }
+
+        .price {
+            font-weight: bold;
+            margin-top: 5px;
+        }
+
+        .discounted {
+            text-decoration: line-through;
+            color: red;
+            margin-right: 8px;
+        }
+
+        button {
+            padding: 12px 20px;
+            border: none;
+            background: orange;
+            color: #000;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+
+        button:hover {
+            background: #ffcc00;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Product List Manager</h1>
+
+    <ul id="product-list"></ul>
+
+    <button onclick="applyDiscount()">Apply 10% Discount on Jacket</button>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
